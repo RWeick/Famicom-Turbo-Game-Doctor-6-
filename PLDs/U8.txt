@@ -1,0 +1,70 @@
+GAL16V8
+
+
+
+A B C D E F G H I GND J O12 O13 O14 O15 O16 O17 O18 O19 VCC
+O19.OE=VCC
+/O19=B
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+/O18:=C*/D*E*F*G*H
+     +/O18*/O17
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+/O17:=C*/D*E*F*G*H
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+     +O13*/O13*I*/I*O12*/O12
+O16.OE=O13*/O13*I*/I*O12*/O12
+/O16=VCC
+    +VCC
+    +VCC
+    +VCC
+    +VCC
+    +VCC
+    +VCC
+O15.OE=VCC
+/O15=B*/O19*C*D*/E*/O16*/F*/O13*/I
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+O14.OE=VCC
+/O14=B*/O19*C*D*/E*/O16*F*/O13*/I
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+O13.OE=O13*/O13*I*/I*O12*/O12
+/O13=VCC
+    +VCC
+    +VCC
+    +VCC
+    +VCC
+    +VCC
+    +VCC
+O12.OE=VCC
+/O12=B*/O19*C*D*/E*O16*/F*/G*/H*/O13*I
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+    +O13*/O13*I*/I*O12*/O12
+DESCRIPTION

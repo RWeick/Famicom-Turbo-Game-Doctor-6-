@@ -1,0 +1,70 @@
+GAL16V8
+
+
+
+A B C D E F G H I GND J O12 O13 O14 O15 O16 O17 O18 O19 VCC
+O19.OE=VCC
+/O19=I
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+O18.OE=VCC
+/O18=/F
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+/O17:=/C*/D*O17*O16*O15
+     +/C*O17*/E*O16*O15
+     +/O17*O15
+     +/O17*/O16*/O14
+     +O17*/O16*O15
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+/O16:=C*/D*O17*O16*O15
+     +C*O17*/E*O16*O15
+     +B*O18*O17*O16*O15
+     +/O16*O15
+     +/O17*/O16*O14
+     +/O17*O16*O15
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+/O15:=/O17*/O16
+     +/O17*/O15
+     +/O16*/O15
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+/O14:=O17*/O16*O15
+     +/O15*/O14
+     +/O17*/O16*/O14
+     +O17*O16*/O14
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+     +B*/B*O19*/O19*C*/C
+O13.OE=VCC
+/O13=/D
+    +/E
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+O12.OE=VCC
+/O12=O17*/H
+    +/O17*/G
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+    +B*/B*O19*/O19*C*/C
+DESCRIPTION
